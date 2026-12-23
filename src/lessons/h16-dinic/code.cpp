@@ -1,0 +1,85 @@
+// H16. Băng thông: luồng cực đại từ s tới t trên mạng cáp hai chiều bằng Dinic.
+// Cáp u – v băng thông c: cạnh u → v còn c và cạnh v → u còn c (cặp e, e ^ 1), dữ liệu đi chiều nào cũng được.
+// Mỗi pha: BFS gán lớp level từ s; rồi tìm liên tục đường s → t chỉ đi từ lớp d sang d + 1 (đồ thị phân lớp),
+// con trỏ it[u] bỏ qua cạnh đã hết hoặc dẫn vào ngõ cụt; hết đường thì sang pha mới. O(n² · m).
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    ios_base::sync_with_stdio(false);
+    cin.tie(nullptr);
+    // @file-io-begin
+    if (fopen("BANGTHONG.INP", "r")) {
+        freopen("BANGTHONG.INP", "r", stdin);
+        freopen("BANGTHONG.OUT", "w", stdout);
+    }
+    // @file-io-end
+    int n, m, s, t;
+    cin >> n >> m >> s >> t;
+    vector<vector<int>> adj(n + 1);
+    vector<int> to;
+    vector<long long> cap;
+    for (int i = 0; i < m; i++) {
+        int u, v;
+        long long c;
+        cin >> u >> v >> c;
+        adj[u].push_back(to.size());
+        to.push_back(v);
+        cap.push_back(c);
+        adj[v].push_back(to.size());
+        to.push_back(u);
+        cap.push_back(c);
+    }
+    long long flow = 0;
+    vector<int> level(n + 1), it(n + 1), path;
+    while (true) {
+        fill(level.begin(), level.end(), -1);
+        level[s] = 0;                                  // @bfs
+        queue<int> q;
+        q.push(s);
+        while (!q.empty()) {
+            int u = q.front();
+            q.pop();
+            for (int e : adj[u])
+                if (cap[e] > 0 && level[to[e]] < 0) {
+                    level[to[e]] = level[u] + 1;       // @lop
+                    q.push(to[e]);
+                }
+        }
+        if (level[t] < 0) break;                       // @het
+        fill(it.begin(), it.end(), 0);
+        while (true) {
+            path.clear();
+            int u = s;
+            while (u != t) {
+                while (it[u] < (int)adj[u].size()) {
+                    int e = adj[u][it[u]];
+                    if (cap[e] > 0 && level[to[e]] == level[u] + 1) break;
+                    it[u]++;
+                }
+                if (it[u] == (int)adj[u].size()) {     // ngõ cụt
+                    if (u == s) break;
+                    level[u] = -1;                     // @lui
+                    int e = path.back();
+                    path.pop_back();
+                    u = to[e ^ 1];
+                    it[u]++;
+                    continue;
+                }
+                int e = adj[u][it[u]];
+                path.push_back(e);                     // @tien
+                u = to[e];
+            }
+            if (u != t) break;
+            long long f = LLONG_MAX;
+            for (int e : path) f = min(f, cap[e]);
+            for (int e : path) {
+                cap[e] -= f;                           // @day
+                cap[e ^ 1] += f;
+            }
+            flow += f;
+        }
+    }
+    cout << flow << '\n';                              // @in
+    return 0;
+}

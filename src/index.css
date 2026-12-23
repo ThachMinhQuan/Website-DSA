@@ -1,0 +1,442 @@
+@import 'tailwindcss';
+@import 'katex/dist/katex.min.css';
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  Ý tưởng giao diện: trang vở ô li của học sinh Việt Nam.
+  Giấy trắng hơi lạnh, kẻ ô màu tím nhạt, lề đỏ, mực tím làm màu nhấn.
+  Chỉ khung mô phỏng mang nền ô li; phần còn lại giữ yên tĩnh.
+*/
+:root {
+  --c-bg: #f9fafd;
+  --c-paper: #ffffff;
+  --c-ink: #1a2238;
+  --c-muted: #4f586d;
+  --c-line: #dde2ee;
+  --c-grid: #ebe7f6;
+  --c-grid-strong: #d9d2ef;
+  --c-margin: #e47474;
+  --c-accent: #4b2e9a;
+  --c-accent-ink: #ffffff;
+  --c-accent-soft: #f0ebfc;
+  --c-code: #f5f6fa;
+  --c-hl: #fff3c2;
+  --c-hl-bar: #d49b00;
+  --c-ok: #1b7a3c;
+  --c-bad: #b42318;
+
+  --r-chua-xet-f: #ffffff;
+  --r-chua-xet-s: #98a1b4;
+  --r-dang-xet-f: #dbe7ff;
+  --r-dang-xet-s: #1d4fc4;
+  --r-so-sanh-f: #fff0c7;
+  --r-so-sanh-s: #9a5800;
+  --r-da-chot-f: #dcf2e2;
+  --r-da-chot-s: #1b7a3c;
+  --r-loai-f: #eef0f4;
+  --r-loai-s: #a0a7b5;
+  --r-loai-t: #6b7385;
+  --r-ket-qua-f: #fde3e4;
+  --r-ket-qua-s: #c0262d;
+  color-scheme: light;
+}
+
+.dark {
+  --c-bg: #11141b;
+  --c-paper: #171b24;
+  --c-ink: #e6e8ef;
+  --c-muted: #a9b0bf;
+  --c-line: #2a303e;
+  --c-grid: #1c2130;
+  --c-grid-strong: #242a3b;
+  --c-margin: #7d3a40;
+  --c-accent: #bba9f8;
+  --c-accent-ink: #160f2e;
+  --c-accent-soft: #272044;
+  --c-code: #131720;
+  --c-hl: #3a3317;
+  --c-hl-bar: #e3b94c;
+  --c-ok: #6fd391;
+  --c-bad: #ff8a80;
+
+  --r-chua-xet-f: #1c2130;
+  --r-chua-xet-s: #5f687c;
+  --r-dang-xet-f: #1b2c56;
+  --r-dang-xet-s: #86a8ff;
+  --r-so-sanh-f: #3a2e10;
+  --r-so-sanh-s: #f0b44a;
+  --r-da-chot-f: #14331e;
+  --r-da-chot-s: #62c884;
+  --r-loai-f: #171a22;
+  --r-loai-s: #4d5466;
+  --r-loai-t: #848ca0;
+  --r-ket-qua-f: #421a1e;
+  --r-ket-qua-s: #ff8087;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: 'Be Vietnam Pro', system-ui, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, Consolas, monospace;
+  --color-bg: var(--c-bg);
+  --color-paper: var(--c-paper);
+  --color-ink: var(--c-ink);
+  --color-muted: var(--c-muted);
+  --color-line: var(--c-line);
+  --color-accent: var(--c-accent);
+  --color-accent-ink: var(--c-accent-ink);
+  --color-accent-soft: var(--c-accent-soft);
+  --color-code: var(--c-code);
+  --color-hl: var(--c-hl);
+  --color-ok: var(--c-ok);
+  --color-bad: var(--c-bad);
+}
+
+html {
+  background: var(--c-bg);
+  color: var(--c-ink);
+  font-family: var(--font-sans);
+  -webkit-text-size-adjust: 100%;
+}
+body {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.6;
+}
+:focus-visible {
+  outline: 2px solid var(--c-accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+::selection {
+  background: var(--c-accent-soft);
+}
+
+/* ---------- Văn bản bài học ---------- */
+.prose-ctq {
+  max-width: 74ch;
+}
+.prose-ctq p,
+.prose-ctq ul,
+.prose-ctq ol {
+  margin: 0.6em 0;
+}
+.prose-ctq ul {
+  list-style: disc;
+  padding-left: 1.4em;
+}
+.prose-ctq ol {
+  list-style: decimal;
+  padding-left: 1.4em;
+}
+.prose-ctq li {
+  margin: 0.25em 0;
+}
+.prose-ctq h3 {
+  font-size: 1.125rem;
+  font-weight: 650;
+  margin: 1.4em 0 0.4em;
+}
+.prose-ctq code:not(pre code) {
+  font-family: var(--font-mono);
+  font-size: 0.9em;
+  background: var(--c-code);
+  border: 1px solid var(--c-line);
+  border-radius: 4px;
+  padding: 0 0.3em;
+}
+.prose-ctq a {
+  color: var(--c-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+/* Bảng trơn trong văn bản; :where giữ độ ưu tiên 0 để lớp tiện ích (py-1, pr-6...) vẫn thắng. */
+:where(.prose-ctq) :where(table) {
+  border-collapse: collapse;
+  margin: 0.8em 0;
+  font-size: 0.925em;
+}
+:where(.prose-ctq) :where(th, td) {
+  border-bottom: 1px solid var(--c-line);
+  padding: 0.3em 0.9em 0.3em 0;
+  text-align: left;
+  vertical-align: top;
+}
+:where(.prose-ctq) :where(th) {
+  font-weight: 650;
+}
+
+/* ---------- Nền vở ô li cho khung mô phỏng ---------- */
+.o-li {
+  background-color: var(--c-paper);
+  background-image:
+    linear-gradient(90deg, transparent 27px, var(--c-margin) 27px, var(--c-margin) 28px, transparent 28px),
+    linear-gradient(var(--c-grid-strong) 1px, transparent 1px),
+    linear-gradient(90deg, var(--c-grid-strong) 1px, transparent 1px),
+    linear-gradient(var(--c-grid) 1px, transparent 1px);
+  background-size:
+    100% 100%,
+    32px 32px,
+    32px 32px,
+    8px 8px;
+}
+
+/* ---------- Vai trò phần tử trong hình vẽ SVG ---------- */
+.rb {
+  stroke-width: 1.5;
+}
+.rb-chua-xet {
+  fill: var(--r-chua-xet-f);
+  stroke: var(--r-chua-xet-s);
+}
+.rb-dang-xet {
+  fill: var(--r-dang-xet-f);
+  stroke: var(--r-dang-xet-s);
+  stroke-width: 3;
+}
+.rb-so-sanh {
+  fill: var(--r-so-sanh-f);
+  stroke: var(--r-so-sanh-s);
+  stroke-width: 2.5;
+  stroke-dasharray: 6 3;
+}
+.rb-da-chot {
+  fill: var(--r-da-chot-f);
+  stroke: var(--r-da-chot-s);
+  stroke-width: 1.5;
+}
+.rb-inner {
+  fill: none;
+  stroke: var(--r-da-chot-s);
+  stroke-width: 1.5;
+}
+.rb-loai {
+  fill: var(--r-loai-f);
+  stroke: var(--r-loai-s);
+  stroke-dasharray: 2 3;
+}
+.rb-ket-qua {
+  fill: var(--r-ket-qua-f);
+  stroke: var(--r-ket-qua-s);
+  stroke-width: 3.5;
+}
+.rt {
+  fill: var(--c-ink);
+  font-family: var(--font-mono);
+}
+.rt-loai {
+  fill: var(--r-loai-t);
+}
+.rg {
+  font-family: system-ui, 'Segoe UI Symbol', sans-serif;
+  font-weight: 700;
+}
+.rg-dang-xet {
+  fill: var(--r-dang-xet-s);
+}
+.rg-so-sanh {
+  fill: var(--r-so-sanh-s);
+}
+.rg-da-chot {
+  fill: var(--r-da-chot-s);
+}
+.rg-loai {
+  fill: var(--r-loai-s);
+}
+.rg-ket-qua {
+  fill: var(--r-ket-qua-s);
+}
+.re {
+  fill: none;
+  stroke: var(--r-chua-xet-s);
+  stroke-width: 1.6;
+}
+.re-dang-xet {
+  stroke: var(--r-dang-xet-s);
+  stroke-width: 3.5;
+}
+.re-so-sanh {
+  stroke: var(--r-so-sanh-s);
+  stroke-width: 3;
+  stroke-dasharray: 7 4;
+}
+.re-da-chot {
+  stroke: var(--r-da-chot-s);
+  stroke-width: 3.5;
+}
+.re-loai {
+  stroke: var(--r-loai-s);
+  stroke-dasharray: 2 4;
+}
+.re-ket-qua {
+  stroke: var(--r-ket-qua-s);
+  stroke-width: 4;
+}
+.mk-chua-xet {
+  fill: var(--r-chua-xet-s);
+}
+.mk-dang-xet {
+  fill: var(--r-dang-xet-s);
+}
+.mk-so-sanh {
+  fill: var(--r-so-sanh-s);
+}
+.mk-da-chot {
+  fill: var(--r-da-chot-s);
+}
+.mk-loai {
+  fill: var(--r-loai-s);
+}
+.mk-ket-qua {
+  fill: var(--r-ket-qua-s);
+}
+.svg-muted {
+  fill: var(--c-muted);
+}
+.svg-ink {
+  fill: var(--c-ink);
+}
+.svg-accent {
+  fill: var(--c-accent);
+}
+.svg-line {
+  stroke: var(--c-muted);
+}
+.svg-accent-stroke {
+  stroke: var(--c-accent);
+}
+.svg-ink-stroke {
+  stroke: var(--c-ink);
+}
+.svg-zone {
+  fill: var(--c-accent);
+  opacity: 0.07;
+}
+
+/* Mẫu chú giải dùng cùng lớp với SVG */
+.chip-role {
+  display: inline-block;
+  width: 1.4em;
+  height: 1.1em;
+  vertical-align: -0.15em;
+}
+
+/* ---------- Code ---------- */
+.code-view {
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  line-height: 1.6;
+  font-variant-ligatures: none;
+}
+.code-line {
+  display: grid;
+  grid-template-columns: 2.8em 1fr;
+  border-left: 3px solid transparent;
+  cursor: pointer;
+}
+.code-line:hover {
+  background: color-mix(in srgb, var(--c-accent-soft) 60%, transparent);
+}
+.code-line.is-active {
+  background: var(--c-hl);
+  border-left-color: var(--c-hl-bar);
+}
+.code-line.is-picked {
+  outline: 1px dashed var(--c-accent);
+  outline-offset: -1px;
+}
+.code-ln {
+  color: var(--c-muted);
+  text-align: right;
+  padding-right: 0.9em;
+  user-select: none;
+  opacity: 0.75;
+}
+.code-tx {
+  white-space: pre;
+}
+.token.comment {
+  color: #4f7a52;
+  font-style: italic;
+}
+.token.keyword,
+.token.builtin {
+  color: var(--c-accent);
+  font-weight: 600;
+}
+.token.string,
+.token.char {
+  color: #a33a1c;
+}
+.token.number,
+.token.boolean {
+  color: #1d4fc4;
+}
+.token.function {
+  color: #7a4a00;
+}
+.token.directive,
+.token.macro {
+  color: #8a3b8f;
+}
+.token.operator,
+.token.punctuation {
+  color: var(--c-muted);
+}
+.dark .token.comment {
+  color: #8dbb8f;
+}
+.dark .token.string,
+.dark .token.char {
+  color: #f0a58c;
+}
+.dark .token.number,
+.dark .token.boolean {
+  color: #8fb3ff;
+}
+.dark .token.function {
+  color: #e6c07b;
+}
+.dark .token.directive,
+.dark .token.macro {
+  color: #e3a4e6;
+}
+
+/* ---------- Chế độ trình chiếu ---------- */
+.sim-present {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  overflow: auto;
+  background: var(--c-bg);
+  padding: 1.25rem 1.5rem;
+  font-size: 1.15rem;
+}
+.sim-present .code-view {
+  font-size: 17px;
+}
+.sim-present .sim-canvas {
+  min-height: 52vh;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .anim {
+    transition:
+      fill 0.25s ease,
+      stroke 0.25s ease,
+      transform 0.3s ease,
+      x 0.3s ease,
+      y 0.3s ease,
+      cx 0.3s ease,
+      cy 0.3s ease;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+}

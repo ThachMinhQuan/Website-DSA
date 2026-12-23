@@ -1,0 +1,12 @@
+node_modules/
+dist/
+build/
+test-results/
+playwright-report/
+*.exe
+__pycache__/
+# Ảnh chân dung gốc độ phân giải cao: web chỉ dùng bản đã thu nhỏ trong public/img
+/img/
+# Tệp nội bộ, chỉ giữ trên máy: ghi chú cho trợ lý AI và bảng tiến độ soạn bài
+CLAUDE.md
+TIEN_DO.md

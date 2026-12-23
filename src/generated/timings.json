@@ -1,0 +1,3024 @@
+{
+  "B6": {
+    "test": "n = q = 200 000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 135,
+        "timeout": false
+      },
+      {
+        "label": "C++ dùng thư viện",
+        "ms": 138,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 820,
+        "timeout": false
+      },
+      {
+        "label": "Python dùng thư viện",
+        "ms": 356,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "C6": {
+    "test": "n = 12, không có ô cấm",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 90,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 713,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E7": {
+    "test": "n = 100, W = 100 000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 76,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 1696,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F15": {
+    "test": "n = q = 200 000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 201,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 1858,
+        "timeout": false
+      },
+      {
+        "label": "Python không đệ quy",
+        "ms": 1123,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G11": {
+    "test": "n = 100 000, m = 200 000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 160,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 520,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A1": {
+    "test": "n = 200 000, mọi a_i ≤ 1 000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 46,
+        "timeout": false
+      },
+      {
+        "label": "C++ ngây thơ",
+        "ms": null,
+        "timeout": true
+      },
+      {
+        "label": "Python",
+        "ms": 114,
+        "timeout": false
+      },
+      {
+        "label": "Python ngây thơ",
+        "ms": null,
+        "timeout": true
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A2": {
+    "test": "q = 100 000, mỗi số khoảng 10^18, đổi sang cơ số 2 hoặc 3",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 107,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 885,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A3": {
+    "test": "q = 10 số nguyên tố gần 10^12",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 44,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 255,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A4": {
+    "test": "n = 5 000 000, q = 100 000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 70,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 461,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A5": {
+    "test": "L = 10^12 − 10^6, R = 10^12",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 31,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 176,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A6": {
+    "test": "q = 100 000 số, mỗi số ≤ 10^6",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 78,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 314,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A7": {
+    "test": "200 000 cặp, một nửa là hai số Fibonacci liên tiếp gần 10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 143,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 434,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A8": {
+    "test": "200 000 truy vấn, a ≤ 10^9, m ≤ 10^9 + 7",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 118,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 616,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A9": {
+    "test": "200 000 truy vấn, b khoảng 10^18",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 235,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 2060,
+        "timeout": false
+      },
+      {
+        "label": "Python dùng thư viện",
+        "ms": 975,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A10": {
+    "test": "q = 10 số nguyên tố lớn nhất không vượt 10^12",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 36,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 512,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A11": {
+    "test": "cộng, trừ hai số 2·10^5 chữ số; chia số 1,9·10^5 chữ số; nhân hai số 1000 chữ số",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 34,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 283,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A12": {
+    "test": "q = 200 000 phép ngẫu nhiên trên số 60 bit",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 112,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 276,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A13": {
+    "test": "q = 200 000 truy vấn, n ≤ 10^6",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 139,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 577,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A14": {
+    "test": "N = 10^18, k = 15 số nguyên tố đầu tiên",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 34,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 133,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A15": {
+    "test": "q = 200 000 truy vấn, n, k ≤ 10^6 (bảng giai thừa đến 2·10^6)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 132,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 786,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A16": {
+    "test": "T = 10 000 hệ, mỗi hệ 10 phương trình, BCNN gần 10^18",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 54,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 161,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A17": {
+    "test": "k = 10, q = 10 truy vấn n gần 10^18",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 28,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 188,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A18": {
+    "test": "8 tích của hai số nguyên tố gần 10^9, một số nguyên tố gần 10^18 và 2^59",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 64,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 190,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "A19": {
+    "test": "k = 10, 1000 ván, mỗi ván 200 đống tới 10^5 viên",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 51,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 142,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B1": {
+    "test": "n = 1000, dãy giảm dần (nhiều đổi chỗ nhất)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 28,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 147,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B2": {
+    "test": "n = 200 000, dãy giảm dần (khoảng 2·10^10 nghịch thế)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 58,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 397,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B3": {
+    "test": "n = 100 000 số ngẫu nhiên, k = n/2",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 54,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 245,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B4": {
+    "test": "n = 200 000 số ngẫu nhiên",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 101,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 767,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B5": {
+    "test": "n = 200 000 số ngẫu nhiên dưới 10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 68,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 301,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B7": {
+    "test": "n = 100 000 khúc gỗ dài tới 10^9, m tới 2·10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 49,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 216,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B8": {
+    "test": "n = 20 000 điểm, tọa độ tới 10^9, trọng số tới 10^4",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 38,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 299,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B9": {
+    "test": "Lưới 500 × 500, 100 000 truy vấn",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 111,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 295,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B10": {
+    "test": "Lưới 500 × 500, 100 000 lần cập nhật, |v| tới 10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 95,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 260,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B11": {
+    "test": "n = 200 000, a_i tới 10^9, S = 10^13",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 47,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 151,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B12": {
+    "test": "n = 200 000 đoạn, tọa độ tới 10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 144,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 604,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B13": {
+    "test": "q = 200 000 thao tác, khóa ngẫu nhiên tới 10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 95,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 256,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B14": {
+    "test": "n = 36, a_i tới 10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 62,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 382,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B15": {
+    "test": "n = q = 100 000, đoạn hỏi gần cả mảng",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 109,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 1048,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B16": {
+    "test": "n = q = 30 000, giá trị tới 10^6",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 51,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 539,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "B17": {
+    "test": "n = m = 10 000, lượng nước tới 10^9 mỗi ngày",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 41,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 420,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "C1": {
+    "test": "n = 70",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 28,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 65,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "C2": {
+    "test": "n = 18 (262 143 bước)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 44,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 195,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "C3": {
+    "test": "n = 20 (17 711 dãy)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 27,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 72,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "C4": {
+    "test": "n = 10, k = 100 000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 57,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 229,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "C5": {
+    "test": "n = 10, k = 5, chỉnh hợp lặp (100 000 cấu hình)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 44,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 170,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "C7": {
+    "test": "n = 10, xuất phát ở ô (1, 2)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 21,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 70,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "C8": {
+    "test": "9 × 9 tối giản, 24 ô cho sẵn, nghiệm duy nhất",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 25,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 62,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "C9": {
+    "test": "n = 12, chi phí đối kháng với cận",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 58,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 654,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "C10": {
+    "test": "n = 2·10^5, |a_i| ≤ 10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 55,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 397,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "C11": {
+    "test": "hai số 10^4 chữ số",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 51,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 610,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "C12": {
+    "test": "n = 4·10^4",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 74,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 698,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "C13": {
+    "test": "n = 2000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 40,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 547,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "D1": {
+    "test": "n = 2·10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 81,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 328,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "D2": {
+    "test": "n = 2·10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 92,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 377,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "D3": {
+    "test": "k = 100, S = 10^4",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 25,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 119,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "D4": {
+    "test": "n = 10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 59,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 143,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "D5": {
+    "test": "n = 2·10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 99,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 350,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "D6": {
+    "test": "n = 10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 159,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 361,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "D7": {
+    "test": "n = 2·10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 98,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 333,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "D8": {
+    "test": "n = 10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 56,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 199,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "D9": {
+    "test": "n = 2·10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 59,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 174,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E1": {
+    "test": "n = 10^5, k = 10",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 31,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 166,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E2": {
+    "test": "m = n = 500",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 48,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 135,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E3": {
+    "test": "n = 2·10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 51,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 132,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E4": {
+    "test": "n = 2·10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 61,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 134,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E5": {
+    "test": "n = m = 2000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 41,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 344,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E6": {
+    "test": "n = m = 2000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 41,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 509,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E8": {
+    "test": "n = 50, W = 5000, c = 1000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 22,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 84,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E9": {
+    "test": "n = 100, S = 50000, a_i = 10^4",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 39,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 571,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E10": {
+    "test": "n = 300, a_i = 10^6",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 34,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 315,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E11": {
+    "test": "|s| = 2000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 46,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 240,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E12": {
+    "test": "n = 16",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 50,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 415,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E13": {
+    "test": "m = 10, n = 300",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 35,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 233,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E14": {
+    "test": "B = 10^18, K = 7",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 27,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 78,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E15": {
+    "test": "n = 2·10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 188,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 588,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E16": {
+    "test": "n = 2·10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 188,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 613,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E17": {
+    "test": "n = 2·10^5, m = 4·10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 286,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 770,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E18": {
+    "test": "n = 85, k ≈ 10^17",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 31,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 65,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E19": {
+    "test": "n = 2·10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 49,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 129,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E20": {
+    "test": "n = 10^6, k = 100",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 38,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 342,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E21": {
+    "test": "n = 2·10^5, a_i ≤ 10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 96,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 770,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E22": {
+    "test": "n = 5·10^5, k = 1000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 81,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 251,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E23": {
+    "test": "n = 2·10^5, C = 10^9, a_i ≤ 100",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 54,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 347,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E24": {
+    "test": "n = 10^4, k = 20",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 31,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 495,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E25": {
+    "test": "m = 1000, L = 10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 38,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 374,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E26": {
+    "test": "n = 2·10^5, B = 18",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 53,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 335,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F1": {
+    "test": "n = q = 2·10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 96,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 376,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F2": {
+    "test": "n = 10^6",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 32,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 133,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F3": {
+    "test": "n = 5·10^5, h_i ≤ 10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 80,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 269,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F4": {
+    "test": "K = 1000, q = 2·10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 67,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 153,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F5": {
+    "test": "n = 2·10^5, k = 1000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 76,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 270,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F6": {
+    "test": "q = 10^5",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 61,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 194,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F7": {
+    "test": "n = 10^4, có nhánh sâu 5000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 29,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 86,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F8": {
+    "test": "q = 5·10^4, khoá ngẫu nhiên",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 44,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 175,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F9": {
+    "test": "q = 5·10^4, có đoạn khoá tăng dần dài",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 46,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 303,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F10": {
+    "test": "q = 5·10^4, nhiều khối lượng khác nhau",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 51,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 203,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F11": {
+    "test": "n = q = 2·10^5, có đoạn nối thành dây",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 88,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 217,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F12": {
+    "test": "n = q = 2·10^5, nửa số câu hỏi là đoạn dài",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 108,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 401,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F13": {
+    "test": "n = q = 10^5, giá trị tới ±10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 85,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 313,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F14": {
+    "test": "n = m = 500, q = 2·10^4",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 41,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 217,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F16": {
+    "test": "n = q = 5·10^4, nhiều đoạn dài",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 94,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 1156,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F17": {
+    "test": "n = q = 5·10^4",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 69,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 702,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F18": {
+    "test": "n = q = 5·10^4",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 108,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 514,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F19": {
+    "test": "q = 10^5, tổng độ dài ≈ 10^6, có từ dài 40 000",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 51,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 160,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F20": {
+    "test": "q = 10^5, x < 2^30 ngẫu nhiên",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 78,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 655,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F21": {
+    "test": "n = q = 2·10^5, nối/hỏi/huỷ ngẫu nhiên",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 103,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 243,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F22": {
+    "test": "n = q = 5·10^4, |a[i]| ≤ 10^9, phiên bản chọn ngẫu nhiên",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 74,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 479,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F23": {
+    "test": "q = 5·10^4, điểm tới 10^9, thêm/xoá/hỏi trộn ngẫu nhiên",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 54,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 368,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "F24": {
+    "test": "q = 5·10^4, toạ độ ngẫu nhiên tới 10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 61,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 486,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G1": {
+    "test": "n = 10^5, q = 2·10^5 thêm/xoá ngẫu nhiên",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 205,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 373,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G2": {
+    "test": "n = m = 2·10^5, có một đường dài đi qua mọi đỉnh",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 162,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 557,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G3": {
+    "test": "n = m = 2·10^5, các lớp nối đầy đủ nên số đường rất lớn",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 125,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 371,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G4": {
+    "test": "lưới 700 × 700, khoảng 55% là đất",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 54,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 373,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G5": {
+    "test": "n = 2·10^5, m = 1,5·10^5 cạnh ngẫu nhiên",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 140,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 408,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G6": {
+    "test": "n = m = 2·10^5, đồ thị hai phía (phải tô hết)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 78,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 244,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G7": {
+    "test": "n = m = 2·10^5, không có vòng, có đường đi dài n đỉnh",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 140,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 446,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G8": {
+    "test": "n = m = 2·10^5, không có vòng",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 154,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 451,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G9": {
+    "test": "n = m = 10^5, có đường đi dài n đỉnh",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 136,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 538,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G10": {
+    "test": "n = m = 10^5, một vòng lớn n/2 đỉnh nối một đường dài",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 77,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 334,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G12": {
+    "test": "n = m = 2·10^5, có đường đi qua mọi đỉnh",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 197,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 599,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G13": {
+    "test": "n = 1000, m = 5000, cạnh xếp ngược nên cần đủ n − 1 vòng",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 39,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 392,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G14": {
+    "test": "n = 150, m = 20000, q = 10^5, có cạnh âm",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 65,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 343,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G15": {
+    "test": "n = m = 2·10^5, chi phí tới 10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 115,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 455,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G16": {
+    "test": "n = m = 10^5, chi phí tới 10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 103,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 379,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G17": {
+    "test": "n = 5·10^4, m = 10^5, mọi đỉnh bậc chẵn",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 69,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 343,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G18": {
+    "test": "n = 16: đồ thị đầy đủ 15 điểm và một điểm lẻ loi (không có đường, phải xét gần hết trạng thái)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 42,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 355,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "G19": {
+    "test": "n = 13: 7 trạm lẻ loi đứng trước 6 trạm nối đủ với nhau (thử 5 màu phải duyệt mọi cách tô 7 trạm đầu)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 37,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 220,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H1": {
+    "test": "n = q = 10^5, cây gần như một đường dài (DFS sâu 7·10^4 tầng), |a|, |x| ≤ 10^9",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 122,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 452,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H2": {
+    "test": "n = q = 10^5, cây gần như một đường dài (độ sâu cỡ 9·10^4)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 119,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 657,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H3": {
+    "test": "n = q = 5·10^4, ống dài tới 10^9 (khoảng cách tới 5·10^13), cây dài pha nhánh",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 95,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 328,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H4": {
+    "test": "n = 10^5, cây dài pha nhánh (đường kính lớn)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 86,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 289,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H5": {
+    "test": "n = 10^5, cây nhị phân đầy đủ, màu gần như khác nhau hết (mỗi màu bị chuyển cỡ log n lần)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 330,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 413,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H6": {
+    "test": "n = q = 5·10^4, cây pha giữa nhị phân và đường ngắn (đường đi cắt qua nhiều chuỗi nhẹ)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 88,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 465,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H7": {
+    "test": "n = 5·10^4, cây gần như đường thẳng (phân rã đủ log n tầng), K = 300",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 82,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 415,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H8": {
+    "test": "n = 5·10^4, 1000 câu hỏi mỗi câu 100 đỉnh khoá (tổng k = 10^5)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 89,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 479,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H9": {
+    "test": "n = 2·10^5: chu trình 5·10^4 đảo, một đuôi dài 10^5 đảo đổ vào, còn lại là cây nhỏ treo ngẫu nhiên",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 74,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 235,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H10": {
+    "test": "n = 10^4, m = 2·10^4, K = 10: đường dài đắt qua mọi thành phố cộng cạnh tắt ngẫu nhiên",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 59,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 431,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H11": {
+    "test": "n = 10^5, m ≈ 10^5: chuỗi dài các vòng nhỏ nối đuôi nhau",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 78,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 342,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H12": {
+    "test": "n = 5·10^4, m = 10^5, có nghiệm (đồ thị kéo theo 10^5 đỉnh, 2·10^5 cạnh)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 80,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 302,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H13": {
+    "test": "n = k = 1000, m = 5000: mỗi lượt phải dò hết một chuỗi dài rồi quay lui",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 43,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 394,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H14": {
+    "test": "R = C = 5·10^4, m = 10^5: nửa bậc thang (đường tăng dài), nửa ngẫu nhiên",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 61,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 217,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H15": {
+    "test": "n = 200, m = 2000: ba lớp 1 → A → B → n, giữa A và B dày ống: rất nhiều đường tăng",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 39,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 248,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H16": {
+    "test": "n = 1000, m = 10^4: 20 lớp mỗi lớp 50 trạm, cáp dày giữa hai lớp liền kề",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 34,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 207,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H17": {
+    "test": "n = 500, m = 5000: nhiều lớp, tuyến dày giữa hai lớp liền kề, một ít tuyến ngược",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 32,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 96,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H18": {
+    "test": "n = 100, m = 1000, K = 10^9: nhiều lớp, sức chở nhỏ nên cần rất nhiều đường tăng",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 31,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 135,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "H19": {
+    "test": "n = 150, a[i][j] ≈ 44 · i · j: cách giao tốt nhất ngược chiều, phải đảo đường dài cho mỗi thợ",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 29,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 245,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "I1": {
+    "test": "dòng dài 10^5 ký tự, có một từ đối xứng dài 4·10^4",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 28,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 84,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "I2": {
+    "test": "T = A…A (10^4 ký tự), P = A…AC (100 ký tự): gần 10^6 phép so sánh",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 26,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 124,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "I3": {
+    "test": "n = 10^5, q = 5·10^4, xâu gần tuần hoàn trên {a, b}, đoạn dài ngẫu nhiên",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 48,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 175,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "I4": {
+    "test": "T = a…a (10^5) + P, P = a…ab (10^5): lùi ở mọi ký tự, một lần xuất hiện cuối",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 30,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 120,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "I5": {
+    "test": "n = 2·10^5 gần toàn chữ a: tổng z cỡ 10^10",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 43,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 155,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "I6": {
+    "test": "n = 10^5 toàn chữ a: 5·10^9 đoạn đối xứng",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 28,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 159,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "I7": {
+    "test": "n = 2·10^5, khối a^499 b lặp lại với một chỗ sửa: các lần so dài trước khi lệch",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 31,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 100,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "I8": {
+    "test": "≈ 2000 từ khoá tổng dài 10^5 (có a^i b), văn bản 10^5 gần toàn chữ a",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 37,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 141,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "I9": {
+    "test": "n = 5·10^4: a…ab, cần đủ log n vòng nhân đôi",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 55,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 258,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "I10": {
+    "test": "s ngẫu nhiên trên {a, b} dài 10^5 (gần 2n trạng thái), 10^4 truy vấn dài 10",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 61,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 373,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E27": {
+    "test": "n = 10^5, a đến 10^6, K = n/4",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 49,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 295,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "E28": {
+    "test": "n = 2·10^5, a đến 10^9 ngẫu nhiên, d = 10^7",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 73,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 375,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "K1": {
+    "test": "q = 10^5, toạ độ ±10^9, có bộ làm tích chạm 8·10^18",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 124,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 313,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "K2": {
+    "test": "n = 2·10^5, toạ độ ±10^9, nhiều đoạn thẳng hàng",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 77,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 234,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "K3": {
+    "test": "q = 10^5, toạ độ ±10^9; 20% cặp thẳng hàng, 15% chung đầu mút",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 121,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 323,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "K4": {
+    "test": "q = 10^5, toạ độ ±10^4, cr² tới 6,4·10^17",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 129,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 269,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "K5": {
+    "test": "n = 10^5 đỉnh hình sao, toạ độ ±10^6",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 56,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 145,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "K6": {
+    "test": "n = 1000 đỉnh hình sao, q = 1000, toạ độ ±10^6; 30% điểm trên biên",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 28,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 224,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "K7": {
+    "test": "n = 10^5, toạ độ ±10^6; một nửa điểm gần đường tròn bán kính 10^6",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 57,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 361,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "K8": {
+    "test": "n = 5·10^4, toạ độ ±10^6; 25% cùng hướng với điểm khác, 15% trên trục",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 50,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 389,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "K9": {
+    "test": "n = 5·10^4 điểm phân biệt, toạ độ ±10^6; nửa số điểm dồn trên 5 cột thẳng đứng",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 52,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 288,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "K10": {
+    "test": "n = 10^4 tấm ngẫu nhiên, toạ độ tới 10^9 (diện tích gần 10^18)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 47,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 271,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "K11": {
+    "test": "n = 10^5, toạ độ ±10^6; nửa số điểm gần một hình elip lớn (bao nhiều đỉnh)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 64,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 357,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "K12": {
+    "test": "n = 10^4, L = 10^4; các đường gần tiếp xúc một đường tròn bán kính 6000 (miền khoảng 800 cạnh)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 29,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 126,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "L1": {
+    "test": "q = 10^5; phần lớn n nằm sát ngưỡng của một lớp (n² ≈ B, n! ≈ B, ...), có cả n = 10^18",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 62,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 244,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "L2": {
+    "test": "n = 2·10^5, giá trị ±10^9 (chạy cách 3); 2000 giá trị khác nhau, mỗi giá trị đều có cặp, đáp án khoảng 10^7",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 66,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 152,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "L3": {
+    "test": "R = 1000, nmax = 30, giá trị trong [0, 1000]: chạy đủ 1000 lượt mà không thấy lỗi",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 27,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 84,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "L4": {
+    "test": "n = 2·10^5 số trong [−10^9, 10^9], khoảng 2 MB dữ liệu",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 32,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 299,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "L5": {
+    "test": "n = 20, a_i ngẫu nhiên tới 10^9 (2^19 tổng)",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 29,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 182,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  },
+  "L6": {
+    "test": "n = 2·10^5, đỉnh ngẫu nhiên (đôi khi ở đầu hoặc cuối), 36 câu hỏi",
+    "runs": [
+      {
+        "label": "C++",
+        "ms": 51,
+        "timeout": false
+      },
+      {
+        "label": "Python",
+        "ms": 113,
+        "timeout": false
+      }
+    ],
+    "at": "2026-12-22",
+    "env": "g++ 16.2.0, Python 3.15.0"
+  }
+}
